@@ -1,0 +1,90 @@
+/* 大曜 NOVA 官网。标题字体为思源宋体 Noto Serif SC 子集（SIL OFL 1.1，见 assets/nova-serif-LICENSE.txt） */
+@font-face{font-family:"Nova Serif";src:url(../assets/nova-serif-2027.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--navy:#0B1F45;--deep:#061229;--moon:#DCE5F4;--ink:#33415E;--line:#CFD7E5;--gold:#D9C08E;--head:"Nova Serif","Songti SC","Noto Serif SC","SimSun",serif;--x:max(6vw,22px)}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.95 "PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}ul,ol{list-style:none;padding:0}dd{margin:0}a{color:inherit}
+h1,h2,h3,dt,.verse,.sign,.brand b,.flow b,.eng,.mail,.en{font-family:var(--head);font-weight:400}
+h1,h2,h3,dt{color:var(--navy);line-height:1.4;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,78px);line-height:1.28;letter-spacing:.03em}
+h2{font-size:clamp(28px,3vw,44px);letter-spacing:.03em}h3{font-size:22px}
+p{max-width:34em;text-wrap:pretty}
+.en{font-size:clamp(17px,1.5vw,22px);line-height:1.5;color:var(--gold)}
+.verse{font-size:clamp(26px,2.9vw,42px);line-height:1.6;color:var(--navy);letter-spacing:.04em}
+:focus-visible{outline:2px solid #7F9BE8;outline-offset:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;background:#fff;padding:8px 16px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 30px;font:400 17px/1.3 var(--head);letter-spacing:.06em;text-decoration:none;cursor:pointer;color:#fff;background:var(--navy);border:1px solid var(--navy);transition:background .25s,color .25s}
+.btn:hover{background:#1C3A74}.btn.light{background:#fff;color:var(--navy);border-color:#fff}.btn.light:hover{background:var(--moon)}
+.btn.ghost{background:none;border-color:rgba(255,255,255,.6)}.btn.ghost:hover{background:#fff;color:var(--navy)}
+.cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px}
+.more{display:inline-block;margin-top:32px;padding:6px 0;font-family:var(--head);color:var(--navy);text-decoration:none;border-bottom:1px solid currentColor}.more:hover{opacity:.7}
+/* 顶栏 */
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px var(--x);color:var(--navy)}
+.top.over{position:absolute;inset:0 0 auto;z-index:3;color:#fff}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand b{font-size:21px;letter-spacing:.08em;white-space:nowrap}
+.wide-nav{display:flex;gap:clamp(18px,2.6vw,42px)}
+.wide-nav a{padding:10px 0;font-size:15px;text-decoration:none;white-space:nowrap;border-bottom:1px solid transparent}.wide-nav a:hover,.wide-nav [aria-current]{border-color:currentColor}
+.menu{display:none}
+/* 满幅画面 */
+.scene{position:relative;display:grid;background:var(--deep);color:var(--moon);overflow:hidden}
+.scene>img,.scene>picture,.scene>picture>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,18,41,.72),rgba(6,18,41,.28) 55%,transparent)}
+.scene .in{position:relative;z-index:1;padding:130px var(--x) 90px;align-self:center}
+.scene h1,.scene h2{color:#fff}.scene .en{margin:14px 0 32px}.scene .more{color:#fff}
+.full{min-height:100vh;min-height:100svh}.page{min-height:68vh;min-height:68svh}.page .in{align-self:end;padding-bottom:72px}.page .en{margin-bottom:0}.page .en+p{margin-top:8px}
+.low{min-height:74vh}.mid{min-height:92vh}
+.scene h2+p:not(.en){margin-top:20px}
+.vow{margin-top:20px;font-family:var(--head);font-size:20px;color:#fff;letter-spacing:.06em}
+.in.wide{width:100%}
+.mail{display:inline-block;margin-top:30px;font-size:clamp(26px,3.4vw,48px);line-height:1.4;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}.mail:hover{border-color:#fff}
+.act{display:flex;align-items:center;gap:16px;margin-top:30px}
+/* 留白段落 */
+.band{padding:clamp(88px,12vw,190px) var(--x)}
+.band+.band:not(.deep){padding-top:0}.deep{background:var(--navy);color:var(--moon)}.deep h2,.deep .verse{color:#fff}.deep+.band:not(.deep){padding-top:clamp(88px,12vw,190px)}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,7vw,120px)}
+.text p+p{margin-top:24px}.text>p:first-child{margin-top:8px}
+.lines>div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:24px;align-items:baseline;padding:26px 0;border-top:1px solid var(--line)}.lines>div:last-child{border-bottom:1px solid var(--line)}dt{font-size:24px}
+.ink{position:relative;display:grid;min-height:92vh;background:#F3F5F8;overflow:hidden}
+.ink>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ink .in{position:relative;align-self:start;padding:clamp(88px,11vw,170px) var(--x);max-width:calc(36em + 2*var(--x))}.ink .verse{margin:30px 0 20px}
+.ink .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,5vw,90px);max-width:none}.trio h2{font-size:clamp(24px,2.1vw,32px);margin-bottom:14px}
+.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.4vw,40px);margin-top:64px}
+.quad a{display:block;text-decoration:none;overflow:hidden}.quad img{width:100%;aspect-ratio:3/4.4;object-fit:cover;transition:opacity .4s}.quad a:hover img{opacity:.84}.quad h3{margin:26px 0 10px}.quad p{font-size:16px;line-height:1.85}
+.rows section{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center}.rows section:nth-child(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.rows section:nth-child(even) img{order:2}
+.rows img{width:100%;height:78vh;object-fit:cover}.rows section>div{padding:60px clamp(32px,6vw,110px)}.rows h2{margin-bottom:22px;font-size:clamp(28px,2.6vw,40px)}
+/* 研究四步：一条横线，月相由缺到圆 */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:64px;max-width:1240px}
+.flow li{position:relative;text-align:center}
+.flow svg{display:block;width:clamp(48px,7vw,92px);margin:auto}.flow circle{fill:rgba(220,229,244,.07);stroke:rgba(220,229,244,.5);stroke-width:.5}.flow path{fill:#EEF3FC}
+.flow b{display:block;margin-top:20px;font-size:clamp(15px,1.9vw,26px);color:#fff;white-space:nowrap}
+.flow li+li::before{content:"";position:absolute;top:calc(clamp(48px,7vw,92px)/2);right:calc(50% + clamp(32px,4.6vw,64px));width:calc(100% - clamp(64px,9.2vw,128px));height:1px;background:var(--gold)}
+.flow li+li::after{content:"";position:absolute;top:calc(clamp(48px,7vw,92px)/2 - 3.5px);right:calc(50% + clamp(32px,4.6vw,64px));width:8px;height:8px;border:solid var(--gold);border-width:1px 1px 0 0;transform:rotate(45deg)}
+.deep .nar{margin-top:16px}.deep .sm{margin-top:90px;font-size:26px}.deep .flow{margin-top:44px}
+.eng{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:16px;padding-bottom:30px;margin-bottom:30px;border-bottom:1px solid var(--line);font-size:clamp(22px,2.2vw,32px);line-height:1.5;color:var(--navy);white-space:nowrap}
+.note{max-width:none;padding:34px var(--x);font-size:15px}
+.way{counter-reset:w}.way li{counter-increment:w;display:grid;grid-template-columns:2.2em minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,70px);align-items:baseline;padding:44px 0;border-top:1px solid var(--line)}.way li::before{content:counter(w);font:400 clamp(34px,4vw,60px)/1 var(--head);color:#8D9DBD}
+.way+.cta{margin-top:20px}
+.legal{max-width:60em}.legal h1{font-size:clamp(34px,4vw,54px);margin-bottom:36px}.legal p+p{margin-top:22px}
+footer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(36px,7vw,120px);padding:80px var(--x) 64px;background:var(--deep);color:#AEBBD3;font-size:14px;line-height:1.9}
+footer nav{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:20px}footer a{padding:6px 0;text-decoration:none}footer a:hover{color:#fff}.sign{font-size:28px;color:#fff;letter-spacing:.08em}footer p+p{margin-top:16px}
+.lost{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:26px;padding:32px;text-align:center}
+@media(max-width:980px){.wide-nav{display:none}.menu{display:block;position:relative}.menu summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 4px;font-family:var(--head);letter-spacing:.08em}.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;right:0;top:50px;z-index:5;width:min(74vw,300px);display:grid;padding:14px 26px;background:#fff;color:var(--navy);box-shadow:0 18px 50px rgba(6,18,41,.35)}.menu a{padding:13px 0;font-family:var(--head);font-size:18px;text-decoration:none}.menu a+a{border-top:1px solid var(--line)}.menu [aria-current]{color:#5B74AE}
+.quad{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:52px}}
+@media(max-width:760px){body{font-size:16px}
+.scene::after{background:linear-gradient(180deg,rgba(6,18,41,.35),rgba(6,18,41,.5))}
+.full .in{align-self:center;padding:110px var(--x) 60px}.cta .btn{flex:1 1 130px;justify-content:center;padding:0 12px;white-space:nowrap}
+.split,.ink .trio,footer{grid-template-columns:minmax(0,1fr)}.lines>div{grid-template-columns:minmax(0,1fr);gap:4px;padding:20px 0}
+.quad{grid-template-columns:minmax(0,1fr);margin-top:40px}.quad img{aspect-ratio:3/2}.quad h3{margin-top:20px}
+.rows section,.rows section:nth-child(even){grid-template-columns:minmax(0,1fr)}.rows section:nth-child(even) img{order:0}.rows img{height:auto;aspect-ratio:3/2}.rows section>div{padding:36px var(--x) 72px}
+.ink{min-height:0}.ink .in{padding-bottom:min(70vw,340px)}.ink .trio{padding-bottom:88px}
+.eng{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:56px}
+.way li{grid-template-columns:1.6em minmax(0,1fr);gap:4px 14px;padding:30px 0}.way p{grid-column:2}
+.flow{margin-inline:-12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* 各页画面取景，顶部压暗让导航清楚 */
+.scene:first-child::before{content:"";position:absolute;inset:0 0 auto;height:170px;z-index:1;background:linear-gradient(rgba(6,18,41,.7),transparent)}
+.p-approach>img,.p-about-wide>img{object-position:50% 0}.p-crossborder>img{object-position:50% 78%}
+.ink .in p+p{margin-top:18px}
+@media(max-width:760px){.p-about-wide>img{object-position:88% 0}.p-approach>img{object-position:68% 0}.p-crossborder>img{object-position:42% 78%}}
