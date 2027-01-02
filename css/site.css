@@ -101,3 +101,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:20px}footer a{pad
 .bright .in{align-self:start;padding-top:72px}.full.bright .in{padding-top:120px}.bright::after{background:linear-gradient(180deg,rgba(11,31,69,.5),rgba(11,31,69,.66) 52%,rgba(11,31,69,.04) 80%)}
 .low{min-height:640px}}
 @media(min-width:761px){.star .in>p,.bright .in>p{max-width:27em}}
+/* 大曜智研：AI 应用四项 */
+.pale{background:#EEF2F8}.pale+.band:not(.deep){padding-top:clamp(88px,12vw,190px)}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(36px,7vw,120px);margin-top:56px}.apps>div{padding:32px 0;border-top:1px solid #C3CEE0}.apps dt{margin-bottom:10px}
+.clear::after{background:linear-gradient(90deg,rgba(6,18,41,.5),rgba(6,18,41,.2) 45%,transparent 70%)}
+@media(max-width:760px){.apps{grid-template-columns:minmax(0,1fr);margin-top:32px}.apps>div{padding:22px 0}.clear .in{align-self:start;padding-top:72px}.full.clear .in{padding-top:120px}.clear::after{background:linear-gradient(180deg,rgba(6,18,41,.42),rgba(6,18,41,.3) 55%,transparent 75%)}}
+.band+.band.pale{padding-top:clamp(88px,12vw,190px)}
