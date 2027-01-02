@@ -88,3 +88,16 @@ footer nav{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:20px}footer a{pad
 .p-approach>img,.p-about-wide>img{object-position:50% 0}.p-crossborder>img{object-position:50% 78%}
 .ink .in p+p{margin-top:18px}
 @media(max-width:760px){.p-about-wide>img{object-position:88% 0}.p-approach>img{object-position:68% 0}.p-crossborder>img{object-position:42% 78%}}
+/* 明亮维港：只在文字一侧加淡淡的深蓝 */
+.bright::after{background:linear-gradient(90deg,rgba(11,31,69,.72),rgba(11,31,69,.34) 42%,transparent 72%)}
+.plain{padding-block:clamp(72px,8vw,120px)}.plain .mail{margin-top:22px}.plain+*{border-top:1px solid rgba(255,255,255,.12)}
+@media(max-width:760px){.bright::after{background:linear-gradient(180deg,rgba(11,31,69,.35),rgba(11,31,69,.5) 55%,rgba(11,31,69,.1))}}
+/* 压字一侧加深，保证小字清楚；手机取景对准主体 */
+.star::after{background:linear-gradient(90deg,rgba(6,18,41,.9),rgba(6,18,41,.72) 34%,rgba(6,18,41,.12) 60%,transparent 74%)}
+.bright::after{background:linear-gradient(90deg,rgba(11,31,69,.9),rgba(11,31,69,.72) 32%,rgba(11,31,69,.1) 60%,transparent 74%)}
+.bright .en{color:#F3DDB0}
+@media(max-width:760px){.star img{object-position:86% 100%}.p-sail>img{object-position:90% 0}
+.star .in{align-self:start;padding-top:104px}.star::after{background:linear-gradient(180deg,rgba(6,18,41,.55),rgba(6,18,41,.68) 62%,rgba(6,18,41,.06) 84%)}
+.bright .in{align-self:start;padding-top:72px}.full.bright .in{padding-top:120px}.bright::after{background:linear-gradient(180deg,rgba(11,31,69,.5),rgba(11,31,69,.66) 52%,rgba(11,31,69,.04) 80%)}
+.low{min-height:640px}}
+@media(min-width:761px){.star .in>p,.bright .in>p{max-width:27em}}
