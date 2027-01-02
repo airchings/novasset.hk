@@ -54,7 +54,7 @@ p{max-width:34em;text-wrap:pretty}
 .rows section{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center}.rows section:nth-child(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.rows section:nth-child(even) img{order:2}
 .rows img{width:100%;height:78vh;object-fit:cover}.rows section>div{padding:60px clamp(32px,6vw,110px)}.rows h2{margin-bottom:22px;font-size:clamp(28px,2.6vw,40px)}
 /* 研究四步：一条横线，月相由缺到圆 */
-.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:64px;max-width:1240px}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:64px;max-width:1240px}
 .flow li{position:relative;text-align:center}
 .flow svg{display:block;width:clamp(48px,7vw,92px);margin:auto}.flow circle{fill:rgba(220,229,244,.07);stroke:rgba(220,229,244,.5);stroke-width:.5}.flow path{fill:#EEF3FC}
 .flow b{display:block;margin-top:20px;font-size:clamp(15px,1.9vw,26px);color:#fff;white-space:nowrap}
@@ -107,3 +107,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:20px}footer a{pad
 .clear::after{background:linear-gradient(90deg,rgba(6,18,41,.5),rgba(6,18,41,.2) 45%,transparent 70%)}
 @media(max-width:760px){.apps{grid-template-columns:minmax(0,1fr);margin-top:32px}.apps>div{padding:22px 0}.clear .in{align-self:start;padding-top:72px}.full.clear .in{padding-top:120px}.clear::after{background:linear-gradient(180deg,rgba(6,18,41,.42),rgba(6,18,41,.3) 55%,transparent 75%)}}
 .band+.band.pale{padding-top:clamp(88px,12vw,190px)}
+/* 大曜智研：五步流程、监测、引擎 */
+.way h3{font-size:clamp(24px,2.3vw,34px)}.pale .way{margin-top:56px}.pale .way li{border-color:#C3CEE0;padding:36px 0}.pale .way li:last-child{padding-bottom:0}
+.lead{margin-top:18px}.watch{min-height:72vh}.watch .in{align-self:start;padding-top:clamp(72px,9vw,140px)}.watch::after{background:linear-gradient(180deg,rgba(6,18,41,.5),transparent 55%,rgba(11,31,69,.25) 80%,var(--navy))}
+.grid12{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(36px,7vw,120px);padding-top:56px}.grid12 h3{color:var(--gold);font-size:24px}
+.mini{margin-top:22px}.mini>div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid rgba(220,229,244,.18)}.mini dt{color:#fff;font-size:20px}
+@media(max-width:760px){.flow b{font-size:14px;letter-spacing:0}.flow svg{width:40px}.flow li+li::before,.flow li+li::after{display:none}.pale .way{margin-top:28px}.pale .way li{padding:26px 0}.grid12{grid-template-columns:minmax(0,1fr);gap:52px;padding-top:36px}.mini>div{grid-template-columns:6.6em minmax(0,1fr);gap:12px;padding:14px 0}.mini dt{font-size:18px}.watch{min-height:58vh}}
