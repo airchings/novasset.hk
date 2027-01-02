@@ -4,7 +4,7 @@ document.querySelectorAll('[data-copy]').forEach(b => {
   b.hidden = false;
   const out = b.nextElementSibling;
   b.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(b.dataset.copy); out.textContent = '已复制'; }
+    try { await navigator.clipboard.writeText(b.dataset.copy); out.textContent = '已複製'; }
     catch { out.textContent = b.dataset.copy; }
   });
 });
